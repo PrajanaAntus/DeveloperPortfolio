@@ -19,3 +19,14 @@ This project reflects my learning journey as a Computer Science and Engineering 
 **Subject:** CSE103  
 **Section:** C  
 **Batch:** 2026–2030
+
+## Project Objectives
+
+The main objectives of this project are:
+
+1. To understand and practice fundamental Linux commands and system operations.
+2. To develop Bash scripts for automating simple tasks.
+3. To understand Git and GitHub for version control and project management.
+4. To integrate REST APIs using Python and process JSON data.
+5. To create and maintain a professional developer portfolio.
+6. To improve practical programming, problem-solving, and technical documentation skills.
