@@ -1,0 +1,552 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ritam Srivastava | Developer Portfolio</title>
+
+    <meta name="description" content="Ritam Srivastava's developer portfolio showcasing CSE projects, technical skills, and learning journey.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --background: #f8f6f0;
+            --surface: #ffffff;
+            --primary: #263b35;
+            --secondary: #62766b;
+            --text: #292d2b;
+            --muted: #777d78;
+            --border: #e5e2d9;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Navigation */
+
+        header {
+            background: #eeeae0;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero-tag {
+            color: var(--secondary);
+            background: #e8ece5;
+            padding: 7px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            color: var(--primary);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .hero h2 {
+            font-size: 21px;
+            font-weight: 500;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: var(--muted);
+            margin-bottom: 28px;
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+        }
+
+        /* General Sections */
+
+        section {
+            padding: 75px 10%;
+        }
+
+        .section-title {
+            font-size: 30px;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        /* About */
+
+        .about-card {
+            background: var(--surface);
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .about-card p {
+            margin-bottom: 12px;
+        }
+
+        /* Education */
+
+        .education-card {
+            background: var(--surface);
+            border-left: 5px solid var(--primary);
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .education-card h3 {
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        /* Skills */
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #e8ece5;
+            color: var(--primary);
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Projects */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+        }
+
+        .project-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.07);
+        }
+
+        .project-card h3 {
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .project-link {
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        /* Goals */
+
+        .goal-card {
+            background: var(--surface);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+
+        /* Contact */
+
+        .contact-card {
+            background: var(--primary);
+            color: white;
+            padding: 35px;
+            border-radius: 12px;
+        }
+
+        .contact-card h2 {
+            color: white;
+        }
+
+        .contact-card p {
+            margin: 12px 0;
+        }
+
+        .contact-card a {
+            color: #d8e5da;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #eeeae0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+
+            .hero {
+                min-height: 75vh;
+            }
+
+            .hero h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <a href="#home" class="logo">Ritam.</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+
+    <section class="hero" id="home">
+
+        <span class="hero-tag">Computer Science Engineering Student</span>
+
+        <h1>Hi, I'm Ritam Srivastava</h1>
+
+        <h2>Exploring AI/ML & Full-Stack Development</h2>
+
+        <p>
+            I am passionate about programming, technology, and building
+            practical applications. I enjoy learning new concepts and
+            transforming ideas into useful digital solutions.
+        </p>
+
+        <a href="#projects" class="button">Explore My Projects</a>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p class="section-description">
+            A little introduction about my academic and technical journey.
+        </p>
+
+        <div class="about-card">
+
+            <p>
+                I am Ritam Srivastava, a Bachelor of Technology student
+                pursuing Computer Science and Engineering at
+                K.R. Mangalam University, Gurugram, Haryana.
+            </p>
+
+            <p>
+                I am interested in Data Science, Artificial Intelligence,
+                Machine Learning, and Full-Stack Development.
+            </p>
+
+            <p>
+                I am developing my programming and problem-solving skills
+                through practical assignments, technical learning, and
+                project development.
+            </p>
+
+            <p>
+                My goal is to build intelligent and user-friendly
+                applications that address real-world problems.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Education Section -->
+
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-card">
+
+            <h3>K.R. Mangalam University</h3>
+
+            <p>Bachelor of Technology — Computer Science and Engineering</p>
+
+            <p>Gurugram, Haryana, India</p>
+
+            <p>Batch: 2026–2030</p>
+
+            <p>Section: C</p>
+
+            <p>Expected Graduation: May 2030</p>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <p class="section-description">
+            Technologies and tools I have been learning and practicing.
+        </p>
+
+        <div class="skills-container">
+
+            <span class="skill">Python</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">TypeScript</span>
+            <span class="skill">Linux</span>
+            <span class="skill">Git</span>
+            <span class="skill">GitHub</span>
+            <span class="skill">REST APIs</span>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="section-description">
+            A selection of my learning and development work.
+        </p>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+
+                <h3>Developer Portfolio</h3>
+
+                <p>
+                    A CSE103 portfolio documenting my practical work
+                    in Linux commands, shell scripting, API interaction,
+                    GitHub, and professional development.
+                </p>
+
+                <a
+                    class="project-link"
+                    href="https://github.com/PrajanaAntus/DeveloperPortfolio"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View on GitHub →
+                </a>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Pocket-Wise</h3>
+
+                <p>
+                    An AI-powered financial literacy platform designed
+                    to explain financial concepts such as budgeting,
+                    interest, credit, and investing through accessible
+                    educational experiences.
+                </p>
+
+                <a
+                    class="project-link"
+                    href="https://github.com/PrajanaAntus/pocket_wise"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View on GitHub →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Career Goals Section -->
+
+    <section id="goals">
+
+        <h2 class="section-title">Career Goals</h2>
+
+        <div class="goal-card">
+
+            <p>
+                My current learning focus is building a strong foundation
+                in computer science, Python programming, data structures,
+                and web technologies.
+            </p>
+
+            <p>
+                I aim to explore Artificial Intelligence and Machine
+                Learning while strengthening my Full-Stack Development
+                skills through practical projects.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section id="contact">
+
+        <div class="contact-card">
+
+            <h2 class="section-title">Let's Connect</h2>
+
+            <p>
+                I am interested in learning, collaborating, and
+                connecting with people in technology.
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/PrajanaAntus"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    github.com/PrajanaAntus
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/ritam-srivastava-b96826414/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View My LinkedIn Profile
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>
+            © 2026 Ritam Srivastava | Developer Portfolio
+        </p>
+        <p>Built with HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
