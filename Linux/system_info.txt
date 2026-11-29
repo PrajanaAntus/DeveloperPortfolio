@@ -1,0 +1,19 @@
+===== SYSTEM INFORMATION =====
+
+Username:
+Ritam
+
+System:
+MINGW64_NT-10.0-26300 LOQ-BUNN7 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+Current Directory:
+/c/Users/Ritam/OneDrive/Desktop/DeveloperPortfolio
+
+Date:
+Sun Nov 29 18:23:50 IST 2026
+
+Disk Space:
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  202G  124G   78G  62% /
+D:                    127G   74G   54G  58% /d
+E:                    147G  2.3G  145G   2% /e
