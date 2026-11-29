@@ -22,9 +22,15 @@ ps aux | head -10 >>       PID    PPID    PGID     WINPID   TTY         UID    S
        91       1      91       5684  ?         197609 18:14:38 /usr/bin/mintty
       745      92     744      23972  pty0      197609 22:36:10 /usr/bin/bash
 
+
 df -h >> Filesystem            Size  Used Avail Use% Mounted on
 C:/Program Files/Git  202G  124G   78G  62% /
 D:                    127G   74G   54G  58% /d
 E:                    147G  2.3G  145G   2% /e
+
+free -h >>
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       652Mi       6.5Gi       4.1Mi       630Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
 
 
