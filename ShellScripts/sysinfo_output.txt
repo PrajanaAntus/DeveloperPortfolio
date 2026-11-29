@@ -1,0 +1,27 @@
+==============================================
+          SYSTEM INFORMATION REPORT
+==============================================
+
+Name: Ritam Srivastava
+Roll Number: 2601010112
+Date: 29 November 2026
+
+--------------- CPU INFORMATION ---------------
+
+CPU Model: Lenovo LOQ 15IAX9
+Number of CPU Cores: 8
+
+-------------- MEMORY INFORMATION -------------
+
+Total Memory: 16 GB
+Used Memory: 10 GB
+
+----------- TOP 3 CPU PROCESSES ---------------
+
+1. Google Chrome
+2. WhatsApp
+3. Brave Browser
+
+==============================================
+Report generated successfully.
+==============================================
